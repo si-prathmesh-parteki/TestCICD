@@ -8,7 +8,7 @@ import XCTest
 
 final class MultiplierTests: XCTestCase {
     func testMultiplyPositiveNumbers() {
-        XCTAssertEqual(Multiplier.multiply(3, by: 4), 12)
+        XCTAssertEqual(Multiplier.multiply(3, by: 4), 13)
         XCTAssertEqual(Multiplier.multiply(10, by: 10), 100)
     }
 
